@@ -1,0 +1,486 @@
+/*
+font 1 ==> font-family: "Source Sans 3", sans-serif;
+font 2 ==> font-family: "Poppins", sans-serif;
+*/
+
+:root {
+    --fontOne: "Poppins", sans-serif;
+    --fontTwo: "Source Sans 3",
+        sans-serif;
+}
+
+body::selection {
+    color: white;
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    font-size: 38px;
+    font-weight: 700;
+    font-family: var(--fontOne);
+}
+
+
+/* ========== start navbar ========== */
+.my-font-ul {
+    font-family: var(--fontOne);
+    font-size: 13px;
+}
+
+.my-logo {
+    font-family: var(--fontTwo);
+    position: relative;
+
+}
+
+.my-logo::after {
+    content: '';
+    background-color: #00BED7;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    right: -9px;
+    bottom: 14px;
+    position: absolute;
+}
+
+.my-icons-nav i {
+    font-size: 13px;
+}
+
+/* ========== end navbar ========== */
+
+
+
+/* ========== start header ========== */
+#header-1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(../images/bg-image-28.jpg);
+}
+
+#header-2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(../images/bg-image-29.jpg);
+}
+
+#header-1,
+#header-2 {
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: var(--fontOne);
+}
+
+#header-1 button,
+#header-2 button {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    padding: 14px 30px;
+    position: relative;
+    transition: 0.5s;
+    margin: 0 6px;
+    letter-spacing: -1px;
+}
+
+#header-1 button:hover,
+#header-2 button:hover {
+    transform: translateY(-2px);
+}
+
+#header-1 .hov-but:hover,
+#header-2 .hov-but:hover {
+    color: black;
+}
+
+#header-1 h1,
+#header-2 h1 {
+    font-size: 100px;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+#header-1 p,
+#header-2 p {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* ========== end navbar ========== */
+
+
+
+/* ========== start description ========== */
+.my-description h3 {
+    font-size: 13px;
+}
+
+.my-description button {
+    font-size: 11px;
+    font-weight: 500;
+    transition: 0.5;
+}
+
+.my-description p {
+    font-family: var(--fontTwo);
+    color: rgb(120, 120, 120);
+    font-weight: 300;
+}
+
+.my-description button:hover {
+    color: white !important;
+    background-color: black;
+}
+
+/* ========== end description ========== */
+
+
+
+/* ========== start people cards ========== */
+#people {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+#people {
+    border-top: 1px solid rgb(0, 0, 0, .1);
+}
+
+#people h2 {
+    position: relative;
+}
+
+#people h2 span {
+    position: absolute;
+    left: 50%;
+    top: -35px;
+    font-size: 75px;
+    color: #F2F2F2;
+    z-index: -1;
+    transform: translateX(-50%);
+}
+
+#people .head-people p {
+    color: rgb(120, 120, 120);
+    font-weight: 400;
+    font-size: 18px;
+    font-family: var(--fontTwo);
+}
+
+#people .my-card {
+    font-family: var(--fontOne);
+}
+
+#people .my-card i {
+    font-size: 12px;
+}
+
+#people .my-card .spa-1 {
+    font-size: 13px;
+}
+
+#people .my-card .spa-2 {
+    font-size: 12px;
+}
+
+#people .my-card .inner .layer {
+    position: absolute;
+    top: 15%;
+    left: 0;
+    transition: 0.3s;
+    opacity: 0;
+}
+
+#people .my-card .inner:hover .layer {
+    top: 0;
+    opacity: 1;
+}
+
+/* ========== end people cards ========== */
+
+
+
+
+/* ========== start services ========== */
+#services {
+    padding: 100px 0;
+    background-color: #626262;
+}
+
+#services .header-serv {
+    font-family: var(--fontOne);
+}
+
+#services .header-serv h5 {
+    font-size: 13px;
+}
+
+#services h2 {
+    position: relative;
+    z-index: 1;
+    font-family: var(--fontOne);
+}
+
+#services h2 span {
+    position: absolute;
+    left: -6%;
+    top: -35px;
+    font-size: 75px;
+    color: #6B6B6B;
+    z-index: -1;
+}
+
+#services p {
+    font-family: var(--fontTwo);
+}
+
+#services .child-2 .my-item span {
+    font-family: var(--fontTwo);
+}
+
+/* ========== end services ========== */
+
+
+
+
+/* ========== start pricing ========== */
+#pricing {
+    padding: 100px 0;
+    background-color: #F7F7F7;
+    z-index: -2;
+}
+
+#pricing .header-pric {
+    position: relative;
+    z-index: 1;
+}
+
+#pricing .header-pric h2 {
+    position: relative;
+    font-family: var(--fontOne);
+}
+
+#pricing .header-pric h2 span {
+    position: absolute;
+    left: 50%;
+    top: -35px;
+    font-size: 75px;
+    color: #EAEAEA;
+    z-index: -1;
+    transform: translateX(-50%);
+}
+
+#pricing .header-pric p {
+    color: rgb(120, 120, 120);
+    font-weight: 400;
+    font-size: 18px;
+    font-family: var(--fontTwo);
+}
+
+#pricing .content-pric .inner .num-inner {
+    font-family: var(--fontOne);
+}
+
+#pricing .content-pric .inner .num-inner h2 span {
+    position: absolute;
+    top: 0%;
+    left: -10px;
+}
+
+#pricing .content-pric .inner .num-inner h2 {
+    font-weight: 500;
+    font-size: 55px;
+    left: 10px;
+    top: 0;
+    color: rgb(31, 31, 31);
+}
+
+#pricing .content-pric .inner .num-inner .sspan-num {
+    font-size: 13px;
+    color: rgb(31, 31, 31);
+}
+
+#pricing .content-pric .inner .text-inner {
+    font-family: var(--fontOne);
+    color: rgb(120, 120, 120);
+    font-size: 14px;
+}
+
+#pricing button {
+    font-family: var(--fontOne);
+    font-size: 12px;
+}
+
+#pricing .my-var .best-value {
+    position: relative;
+}
+
+#pricing .my-var .best-value {
+    font-size: 10px;
+    font-weight: 500;
+    font-family: var(--fontOne);
+    letter-spacing: 1px;
+}
+
+#pricing .inner {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+    transition: 0.5s;
+}
+
+#pricing .inner:hover {
+    box-shadow: 0 0.5rem 2rem 1rem rgba(0, 0, 0, 0.140);
+}
+
+/* ========== end pricing ========== */
+
+
+
+
+/* ========== start slider 2 ========== */
+#my-last-slider {
+    font-family: var(--fontOne);
+    color: rgb(31, 31, 31);
+    max-width: 750px;
+    margin: auto;
+}
+
+#my-last-slider h4 {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#my-last-slider .image-container {
+    width: 100px;
+    height: 100px;
+    left: 50%;
+    top: -50px;
+    transform: translate(-50%);
+}
+
+#my-last-slider h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#my-last-slider span {
+    font-size: 12px;
+    color: rgb(120, 120, 120);
+    font-weight: 500;
+}
+
+#my-last-slider p {
+    font-size: 16px;
+    color: rgb(120, 120, 120);
+    font-weight: 300;
+}
+
+#my-last-slider .content-slider {
+    padding: 75px 100px;
+    margin: 60px auto;
+}
+
+.my-color-s {
+    background-color: #F7F7F7;
+}
+
+.carousel-control-prev i,
+.carousel-control-next i {
+    color: rgb(120, 120, 120);
+    font-size: 32px;
+    transition: 0.3s;
+}
+
+.carousel-control-prev i:hover,
+.carousel-control-next i:hover {
+    color: #0dcaf0;
+}
+
+#carouselExampleCaptions button.active {
+    background-color: #0dcaf0;
+}
+
+#carouselExampleCaptions .butt-sli {
+    width: 12px;
+    height: 12px;
+    background-color: #c6c5c5;
+    border-radius: 50%;
+}
+
+/* ========== end slider 2 ========== */
+
+
+
+
+
+
+
+/* ========== start footer ========== */
+#footer .container {
+    padding-block: 100px;
+}
+
+#footer h2 {
+    position: relative;
+    z-index: 1;
+    font-family: var(--fontOne);
+}
+
+#footer h2 span {
+    position: absolute;
+    left: -10px;
+    top: -35px;
+    font-size: 75px;
+    color: #F2F2F2;
+    z-index: -1;
+}
+
+#footer .my-container .span-foot {
+    color: rgb(120, 120, 120);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+#footer .my-container p {
+    font-size: 13px;
+    font-weight: 500;
+    font-family: var(--fontOne);
+    color: rgb(31, 31, 31);
+}
+
+#footer .header-contact {
+    padding: 40px 80px 0;
+}
+
+#footer #contact {
+    padding: 40px 80px;
+}
+
+#footer #contact input,
+#footer #contact textarea {
+    outline: none;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #EEEEEE;
+    transition: 0.3s;
+    font-family: var(--fontTwo);
+    width: 75%;
+}
+
+#footer #contact input:focus,
+#footer #contact textarea:focus {
+    border-color: black;
+}
+
+#footer button {
+    font-family: var(--fontOne);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#footer textarea {
+    min-height: 110px;
+}
+
+/* ========== end footer ========== */
